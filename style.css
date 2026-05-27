@@ -1,0 +1,239 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6fb;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: white;
+    padding-bottom: 50px;
+}
+
+.menu {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menu h1 {
+    font-size: 26px;
+    color: #ffffff;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #93c5fd;
+}
+
+.banner {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.texto-banner {
+    flex: 1;
+}
+
+.tag {
+    background-color: #2563eb;
+    color: white;
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.texto-banner h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.texto-banner p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.botao {
+    background-color: #22c55e;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #16a34a;
+    transform: scale(1.05);
+}
+
+.foto-perfil {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.foto-perfil img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+.secao {
+    width: 90%;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.secao h2 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+.subtitulo {
+    margin-bottom: 25px;
+}
+
+.cards-projetos {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 100 1 30px;
+    background-color: #f8fafc;
+    border: 2px solid #0055ff;
+    border-radius: 14px;
+    padding: 22px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #2563eb;
+    box-shadow: 0 10px 20px rgba(37, 99, 235, 0.18);
+}
+
+.card h3 {
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin-bottom: 15px;
+}
+
+.card a {
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.destaque {
+    background-color: #f8fafc;
+    border-color: #2563eb;
+}
+
+.lista-habilidades {
+    padding-left: 22px;
+}
+
+.lista-habilidades li {
+    margin-bottom: 10px;
+}
+
+.links-contato {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.links-contato a {
+    background-color: #1e3a8a;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.links-contato a:hover {
+    background-color: #2563eb;
+}
+
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.tema-alternativo {
+    background-color: #111827;
+    color: #f9fafb;
+}
+
+.tema-alternativo .secao {
+    background-color: #1f2937;
+    color: #f9fafb;
+}
+
+.tema-alternativo .secao h2 {
+    color: #60a5fa;
+}
+
+.tema-alternativo .card {
+    background-color: #374151;
+    border-color: #4b5563;
+}
+
+.tema-alternativo .card h3 {
+    color: #ffffff;
+}
+
+.tema-alternativo .destaque {
+    background-color: #1e40af;
+}
+
